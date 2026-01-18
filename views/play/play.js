@@ -71,7 +71,7 @@ function checkAnswer(answer) {
 }
 
 function renderScore() {
-  let percent = Math.round((score / questions.length) * 100);
+  let percentage = Math.round((score / questions.length) * 100);
   let emoji = "";
   
   if (percentage < 20) {
@@ -86,7 +86,7 @@ function renderScore() {
     emoji = "😊";
   }
 
-  dom_score.innerHTML = `<h2>Score: ${percent}%</h2> <h1>${emoji}</h1>`;
+  dom_score.innerHTML = `<h2>Score: ${percentage}%</h2> <h1>${emoji}</h1>`;
 }
 
 show(dom_start);
