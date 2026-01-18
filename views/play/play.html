@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Play Quiz</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="../../index.html" class="menu-item">Home</a>
+    <a href="play.html" class="menu-item active">Play</a>
+    <a href="../edit/edit.html" class="menu-item">Edit</a>
+  </nav>
+
+  <div id="start" class="center">Start Quiz</div>
+
+  <!-- Quiz view -->
+  <div id="quiz" class="center">
+    <p id="question"></p>
+    <div id="choices">
+      <div id="A" onclick="checkAnswer('A')"></div>
+      <div id="B" onclick="checkAnswer('B')"></div>
+      <div id="C" onclick="checkAnswer('C')"></div>
+      <div id="D" onclick="checkAnswer('D')"></div>
+    </div>
+  </div>
+
+  <!-- Score view -->
+  <div id="scoreContainer" class="center"></div>
+
+  <script src="play.js"></script>
+</body>
+</html>

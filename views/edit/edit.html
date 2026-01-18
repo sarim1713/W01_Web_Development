@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Quiz</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="../../index.html" class="menu-item">Home</a>
+    <a href="../play/play.html" class="menu-item">Play</a>
+    <a href="edit.html" class="menu-item active">Edit</a>
+  </nav>
+
+  <main class="center">
+    <h2>Add a Question</h2>
+
+    <input id="title" placeholder="Question"><br><br>
+    <input id="A" placeholder="Choice A"><br><br>
+    <input id="B" placeholder="Choice B"><br><br>
+    <input id="C" placeholder="Choice C"><br><br>
+    <input id="D" placeholder="Choice D"><br><br>
+
+    <select id="correct">
+      <option value="A">Correct A</option>
+      <option value="B">Correct B</option>
+      <option value="C">Correct C</option>
+      <option value="D">Correct D</option>
+    </select><br><br>
+
+    <button id="save">Save Question</button>
+
+    <p id="message"></p>
+  </main>
+
+  <script src="edit.js"></script>
+</body>
+</html>
